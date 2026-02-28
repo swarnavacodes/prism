@@ -1,0 +1,2166 @@
+[
+  {
+    "content": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "category": "Wisdom"
+  },
+  {
+    "content": "Stay hungry, stay foolish.",
+    "author": "Steve Jobs",
+    "category": "Motivation"
+  },
+  {
+    "content": "Design is not just what it looks like and feels like. Design is how it works.",
+    "author": "Steve Jobs",
+    "category": "Design"
+  },
+  {
+    "content": "Innovation distinguishes between a leader and a follower.",
+    "author": "Steve Jobs",
+    "category": "Leadership"
+  },
+  {
+    "content": "Imagination is more important than knowledge.",
+    "author": "Albert Einstein",
+    "category": "Wisdom"
+  },
+  {
+    "content": "I have no special talent. I am only passionately curious.",
+    "author": "Albert Einstein",
+    "category": "Wisdom"
+  },
+  {
+    "content": "Life is like riding a bicycle. To keep your balance, you must keep moving.",
+    "author": "Albert Einstein",
+    "category": "Wisdom"
+  },
+  {
+    "content": "A person who never made a mistake never tried anything new.",
+    "author": "Albert Einstein",
+    "category": "Wisdom"
+  },
+  {
+    "content": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "author": "Winston Churchill",
+    "category": "Motivation"
+  },
+  {
+    "content": "The future belongs to those who believe in the beauty of their dreams.",
+    "author": "Eleanor Roosevelt",
+    "category": "Motivation"
+  },
+  {
+    "content": "Don't count the days, make the days count.",
+    "author": "Muhammad Ali",
+    "category": "Motivation"
+  },
+  {
+    "content": "Float like a butterfly, sting like a bee.",
+    "author": "Muhammad Ali",
+    "category": "Motivation"
+  },
+  {
+    "content": "The best way to predict the future is to invent it.",
+    "author": "Alan Kay",
+    "category": "Design"
+  },
+  {
+    "content": "Simplicity is the ultimate sophistication.",
+    "author": "Leonardo da Vinci",
+    "category": "Design"
+  },
+  {
+    "content": "Intelligence is the ability to adapt to change.",
+    "author": "Stephen Hawking",
+    "category": "Leadership"
+  },
+  {
+    "content": "However difficult life may seem, there is always something you can do and succeed at.",
+    "author": "Stephen Hawking",
+    "category": "Motivation"
+  },
+  {
+    "content": "The only limit to our realization of tomorrow will be our doubts of today.",
+    "author": "Franklin D. Roosevelt",
+    "category": "Wisdom"
+  },
+  {
+    "content": "It always seems impossible until it's done.",
+    "author": "Nelson Mandela",
+    "category": "Motivation"
+  },
+  {
+    "content": "Education is the most powerful weapon which you can use to change the world.",
+    "author": "Nelson Mandela",
+    "category": "Wisdom"
+  },
+  {
+    "content": "Change your thoughts and you change your world.",
+    "author": "Norman Vincent Peale",
+    "category": "Wisdom"
+  },
+  {
+    "content": "Believe you can and you're halfway there.",
+    "author": "Theodore Roosevelt",
+    "category": "Motivation"
+  },
+  {
+    "content": "Do what you can, with what you have, where you are.",
+    "author": "Theodore Roosevelt",
+    "category": "Wisdom"
+  },
+  {
+    "content": "Life is what happens when you're busy making other plans.",
+    "author": "John Lennon",
+    "category": "Wisdom"
+  },
+  {
+    "content": "Everything will be okay in the end. If it's not okay, it's not the end.",
+    "author": "John Lennon",
+    "category": "Wisdom"
+  },
+  {
+    "content": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain"
+  },
+  {
+    "content": "Kindness is the language which the deaf can hear and the blind can see.",
+    "author": "Mark Twain"
+  },
+  {
+    "content": "To be yourself in a world that is constantly trying to make you something else is the greatest accomplishment.",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "content": "Peace begins with a smile.",
+    "author": "Mother Teresa"
+  },
+  {
+    "content": "Spread love everywhere you go. Let no one ever come to you without leaving happier.",
+    "author": "Mother Teresa"
+  },
+  {
+    "content": "Quality is not an act, it is a habit.",
+    "author": "Aristotle"
+  },
+  {
+    "content": "Knowing yourself is the beginning of all wisdom.",
+    "author": "Aristotle"
+  },
+  {
+    "content": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs"
+  },
+  {
+    "content": "The only thing we have to fear is fear itself.",
+    "author": "Franklin D. Roosevelt"
+  },
+  {
+    "content": "In the middle of every difficulty lies opportunity.",
+    "author": "Albert Einstein"
+  },
+  {
+    "content": "It is not the strongest of the species that survive, nor the most intelligent, but the one most responsive to change.",
+    "author": "Charles Darwin"
+  },
+  {
+    "content": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+    "author": "Nelson Mandela"
+  },
+  {
+    "content": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "content": "If you set your goals ridiculously high and it's a failure, you will fail above everyone else's success.",
+    "author": "James Cameron"
+  },
+  {
+    "content": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "content": "Whether you think you can or you think you can't, you're right.",
+    "author": "Henry Ford"
+  },
+  {
+    "content": "The only true wisdom is in knowing you know nothing.",
+    "author": "Socrates"
+  },
+  {
+    "content": "I find that the harder I work, the more luck I seem to have.",
+    "author": "Thomas Jefferson"
+  },
+  {
+    "content": "The way to get started is to quit talking and begin doing.",
+    "author": "Walt Disney"
+  },
+  {
+    "content": "If you can dream it, you can do it.",
+    "author": "Walt Disney"
+  },
+  {
+    "content": "Keep your face always toward the sunshine—and shadows will fall behind you.",
+    "author": "Walt Whitman"
+  },
+  {
+    "content": "Success usually comes to those who are too busy to be looking for it.",
+    "author": "Henry David Thoreau"
+  },
+  {
+    "content": "Dream big and dare to fail.",
+    "author": "Norman Vaughan"
+  },
+  {
+    "content": "The only person you are destined to become is the person you decide to be.",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "content": "Go confidently in the direction of your dreams! Live the life you've imagined.",
+    "author": "Henry David Thoreau"
+  },
+  {
+    "content": "Be yourself; everyone else is already taken.",
+    "author": "Oscar Wilde"
+  },
+  {
+    "content": "To live is the rarest thing in the world. Most people exist, that is all.",
+    "author": "Oscar Wilde"
+  },
+  {
+    "content": "In three words I can sum up everything I've learned about life: it goes on.",
+    "author": "Robert Frost"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "Fall seven times and stand up eight.",
+    "author": "Japanese Proverb"
+  },
+  {
+    "content": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "content": "The mind is everything. What you think you become.",
+    "author": "Buddha"
+  },
+  {
+    "content": "Peace comes from within. Do not seek it without.",
+    "author": "Buddha"
+  },
+  {
+    "content": "Happiness is not something ready made. It comes from your own actions.",
+    "author": "Dalai Lama"
+  },
+  {
+    "content": "If you want to lift yourself up, lift up someone else.",
+    "author": "Booker T. Washington"
+  },
+  {
+    "content": "The journey of a thousand miles begins with one step.",
+    "author": "Lao Tzu"
+  },
+  {
+    "content": "When I let go of what I am, I become what I might be.",
+    "author": "Lao Tzu"
+  },
+  {
+    "content": "Do not wait; the time will never be 'just right.' Start where you stand.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "content": "Whatever the mind can conceive and believe, it can achieve.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "content": "The best way out is always through.",
+    "author": "Robert Frost"
+  },
+  {
+    "content": "Act as if what you do makes a difference. It does.",
+    "author": "William James"
+  },
+  {
+    "content": "Always do your best. What you plant now, you will harvest later.",
+    "author": "Og Mandino"
+  },
+  {
+    "content": "The difference between ordinary and extraordinary is that little extra.",
+    "author": "Jimmy Johnson"
+  },
+  {
+    "content": "Perfection is not attainable, but if we chase perfection we can catch excellence.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "I can't change the direction of the wind, but I can adjust my sails to always reach my destination.",
+    "author": "Jimmy Dean"
+  },
+  {
+    "content": "Put your heart, mind, and soul into even your smallest acts. This is the secret of success.",
+    "author": "Swami Sivananda"
+  },
+  {
+    "content": "You are never too old to set another goal or to dream a new dream.",
+    "author": "C.S. Lewis"
+  },
+  {
+    "content": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "content": "The only person you are destined to become is the person you decide to be.",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "content": "Start where you are. Use what you have. Do what you can.",
+    "author": "Arthur Ashe"
+  },
+  {
+    "content": "When everything seems to be going against you, remember that the airplane takes off against the wind, not with it.",
+    "author": "Henry Ford"
+  },
+  {
+    "content": "Challenges are what make life interesting and overcoming them is what makes life meaningful.",
+    "author": "Joshua J. Marine"
+  },
+  {
+    "content": "The only limit to our realization of tomorrow will be our doubts of today.",
+    "author": "Franklin D. Roosevelt"
+  },
+  {
+    "content": "It does not matter how slowly you go as long as you do not stop.",
+    "author": "Confucius"
+  },
+  {
+    "content": "Our greatest glory is not in never falling, but in rising every time we fall.",
+    "author": "Confucius"
+  },
+  {
+    "content": "Too many of us are not living our dreams because we are living our fears.",
+    "author": "Les Brown"
+  },
+  {
+    "content": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb"
+  },
+  {
+    "content": "Everything you've ever wanted is on the other side of fear.",
+    "author": "George Addair"
+  },
+  {
+    "content": "Dream as if you'll live forever. Live as if you'll die today.",
+    "author": "James Dean"
+  },
+  {
+    "content": "Your time is limited, don't waste it living someone else's life.",
+    "author": "Steve Jobs"
+  },
+  {
+    "content": "Winning isn't everything, but wanting to win is.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "I am thankful for a problem I have because it means I am alive to solve it.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Things work out best for those who make the best of how things work out.",
+    "author": "John Wooden"
+  },
+  {
+    "content": "If you are not willing to risk the usual you will have to settle for the ordinary.",
+    "author": "Jim Rohn"
+  },
+  {
+    "content": "Trust because you are willing to accept the risk, not because it's safe or certain.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Take up one idea. Make that one idea your life--think of it, dream of it, live on that idea.",
+    "author": "Swami Vivekananda"
+  },
+  {
+    "content": "All our dreams can come true if we have the courage to pursue them.",
+    "author": "Walt Disney"
+  },
+  {
+    "content": "Good things come to people who wait, but better things come to those who go out and get them.",
+    "author": "Unknown"
+  },
+  {
+    "content": "If you do what you always did, you will get what you always got.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Success is walking from failure to failure with no loss of enthusiasm.",
+    "author": "Winston Churchill"
+  },
+  {
+    "content": "Just when the caterpillar thought the world was ending, he turned into a butterfly.",
+    "author": "Proverb"
+  },
+  {
+    "content": "Successful people do what unsuccessful people are not willing to do. Don't wish it were easier, wish you were better.",
+    "author": "Jim Rohn"
+  },
+  {
+    "content": "The No. 1 reason people fail in life is because they listen to their friends, family, and neighbors.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "content": "The difference between a successful person and others is not lack of strength not a lack of knowledge but rather a lack of will.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "A river cuts through rock, not because of its power, but because of its persistence.",
+    "author": "Jim Watkins"
+  },
+  {
+    "content": "It's not the years in your life that count. It's the life in your years.",
+    "author": "Abraham Lincoln"
+  },
+  {
+    "content": "Change your thoughts and you change your world.",
+    "author": "Norman Vincent Peale"
+  },
+  {
+    "content": "Either you run the day, or the day runs you.",
+    "author": "Jim Rohn"
+  },
+  {
+    "content": "People often say that motivation doesn't last. Well, neither does bathing - that's why we recommend it daily.",
+    "author": "Zig Ziglar"
+  },
+  {
+    "content": "Life shrinks or expands in proportion to one's courage.",
+    "author": "Anais Nin"
+  },
+  {
+    "content": "There is only one way to avoid criticism: do nothing, say nothing, and be nothing.",
+    "author": "Aristotle"
+  },
+  {
+    "content": "Do what you can, where you are, with what you've got.",
+    "author": "Teddy Roosevelt"
+  },
+  {
+    "content": "We must believe that we are gifted for something, and that this thing, at whatever cost, must be attained.",
+    "author": "Marie Curie"
+  },
+  {
+    "content": "Too many of us are not living our dreams because we are living our fears.",
+    "author": "Les Brown"
+  },
+  {
+    "content": "I didn't fail the test. I just found 100 ways to do it wrong.",
+    "author": "Benjamin Franklin"
+  },
+  {
+    "content": "A person who never made a mistake never tried anything new.",
+    "author": "Albert Einstein"
+  },
+  {
+    "content": "It takes courage to grow up and become who you really are.",
+    "author": "E.E. Cummings"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "People rarely succeed unless they have fun in what they are doing.",
+    "author": "Dale Carnegie"
+  },
+  {
+    "content": "There is no royal road to anything. One thing at a time, all things in succession.",
+    "author": "Joshua Waitzkin"
+  },
+  {
+    "content": "Believe in yourself! Have faith in your abilities! Without a humble but reasonable confidence in your own powers you cannot be successful or happy.",
+    "author": "Norman Vincent Peale"
+  },
+  {
+    "content": "Things turn out best for the people who make the best of the way things turn out.",
+    "author": "John Wooden"
+  },
+  {
+    "content": "The number one reason people fail in life is because they listen to their friends, family, and neighbors.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "content": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb"
+  },
+  {
+    "content": "An unexamined life is not worth living.",
+    "author": "Socrates"
+  },
+  {
+    "content": "Eighty percent of success is showing up.",
+    "author": "Woody Allen"
+  },
+  {
+    "content": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs"
+  },
+  {
+    "content": "Winning isn't everything, but wanting to win is.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "I am thankful for a problem I have because it means I am alive to solve it.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Falling down is not a failure. Failure comes when you stay where you've fallen.",
+    "author": "Socrates"
+  },
+  {
+    "content": "If you're offered a seat on a rocket ship, don't ask what seat! Just get on.",
+    "author": "Sheryl Sandberg"
+  },
+  {
+    "content": "I attribute my success to this: I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "content": "You may be disappointed if you fail, but you are doomed if you don't try.",
+    "author": "Beverly Sills"
+  },
+  {
+    "content": "Remember no one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "The mind is everything. What you think you become.",
+    "author": "Buddha"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "It is never too late to be what you might have been.",
+    "author": "George Eliot"
+  },
+  {
+    "content": "Life isn't about getting and having, it's about giving and being.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "content": "Two roads diverged in a wood, and I—I took the one less traveled by, And that has made all the difference.",
+    "author": "Robert Frost"
+  },
+  {
+    "content": "I attribute my success to this—I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "content": "I've missed more than 9000 shots in my career. I've lost almost 300 games. 26 times I've been trusted to take the game winning shot and missed. I've failed over and over and over again in my life. And that is why I succeed.",
+    "author": "Michael Jordan"
+  },
+  {
+    "content": "The most difficult thing is the decision to act, the rest is merely tenacity.",
+    "author": "Amelia Earhart"
+  },
+  {
+    "content": "Every strike brings me closer to the next home run.",
+    "author": "Babe Ruth"
+  },
+  {
+    "content": "Definiteness of purpose is the starting point of all achievement.",
+    "author": "W. Clement Stone"
+  },
+  {
+    "content": "We must balance conspicuous consumption with conscious capitalism.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "We become what we think about.",
+    "author": "Earl Nightingale"
+  },
+  {
+    "content": "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do, so throw off the bowlines, sail away from safe harbor, catch the trade winds in your sails.  Explore, Dream, Discover.",
+    "author": "Mark Twain"
+  },
+  {
+    "content": "Life is 10% what happens to me and 90% of how I react to it.",
+    "author": "Charles Swindoll"
+  },
+  {
+    "content": "The most common way people give up their power is by thinking they don't have any.",
+    "author": "Alice Walker"
+  },
+  {
+    "content": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb"
+  },
+  {
+    "content": "An unexamined life is not worth living.",
+    "author": "Socrates"
+  },
+  {
+    "content": "Eighty percent of success is showing up.",
+    "author": "Woody Allen"
+  },
+  {
+    "content": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs"
+  },
+  {
+    "content": "Winning isn't everything, but wanting to win is.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "I am thankful for a problem I have because it means I am alive to solve it.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Falling down is not a failure. Failure comes when you stay where you've fallen.",
+    "author": "Socrates"
+  },
+  {
+    "content": "If you're offered a seat on a rocket ship, don't ask what seat! Just get on.",
+    "author": "Sheryl Sandberg"
+  },
+  {
+    "content": "I attribute my success to this: I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "content": "You may be disappointed if you fail, but you are doomed if you don't try.",
+    "author": "Beverly Sills"
+  },
+  {
+    "content": "Remember no one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "The mind is everything. What you think you become.",
+    "author": "Buddha"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "It is never too late to be what you might have been.",
+    "author": "George Eliot"
+  },
+  {
+    "content": "Life isn't about getting and having, it's about giving and being.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "content": "Two roads diverged in a wood, and I—I took the one less traveled by, And that has made all the difference.",
+    "author": "Robert Frost"
+  },
+  {
+    "content": "I attribute my success to this—I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "content": "I've missed more than 9000 shots in my career. I've lost almost 300 games. 26 times I've been trusted to take the game winning shot and missed. I've failed over and over and over again in my life. And that is why I succeed.",
+    "author": "Michael Jordan"
+  },
+  {
+    "content": "The most difficult thing is the decision to act, the rest is merely tenacity.",
+    "author": "Amelia Earhart"
+  },
+  {
+    "content": "Every strike brings me closer to the next home run.",
+    "author": "Babe Ruth"
+  },
+  {
+    "content": "Definiteness of purpose is the starting point of all achievement.",
+    "author": "W. Clement Stone"
+  },
+  {
+    "content": "Life shrinks or expands in proportion to one's courage.",
+    "author": "Anais Nin"
+  },
+  {
+    "content": "The only way of finding the limits of the possible is by going beyond them into the impossible.",
+    "author": "Arthur C. Clarke"
+  },
+  {
+    "content": "Act as if what you do makes a difference. It does.",
+    "author": "William James"
+  },
+  {
+    "content": "What we fear doing most is usually what we most need to do.",
+    "author": "Tim Ferriss"
+  },
+  {
+    "content": "It is not what happens to you, but how you react to it that matters.",
+    "author": "Epictetus"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "People often say that motivation doesn't last. Well, neither does bathing - that's why we recommend it daily.",
+    "author": "Zig Ziglar"
+  },
+  {
+    "content": "There is only one success: to be able to spend your life in your own way.",
+    "author": "Christopher Morley"
+  },
+  {
+    "content": "If you are not willing to risk the usual you will have to settle for the ordinary.",
+    "author": "Jim Rohn"
+  },
+  {
+    "content": "Trust because you are willing to accept the risk, not because it's safe or certain.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Take up one idea. Make that one idea your life--think of it, dream of it, live on that idea.",
+    "author": "Swami Vivekananda"
+  },
+  {
+    "content": "All our dreams can come true if we have the courage to pursue them.",
+    "author": "Walt Disney"
+  },
+  {
+    "content": "Good things come to people who wait, but better things come to those who go out and get them.",
+    "author": "Unknown"
+  },
+  {
+    "content": "If you do what you always did, you will get what you always got.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Success is walking from failure to failure with no loss of enthusiasm.",
+    "author": "Winston Churchill"
+  },
+  {
+    "content": "Just when the caterpillar thought the world was ending, he turned into a butterfly.",
+    "author": "Proverb"
+  },
+  {
+    "content": "Successful people do what unsuccessful people are not willing to do. Don't wish it were easier, wish you were better.",
+    "author": "Jim Rohn"
+  },
+  {
+    "content": "The No. 1 reason people fail in life is because they listen to their friends, family, and neighbors.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "content": "The difference between a successful person and others is not lack of strength not a lack of knowledge but rather a lack of will.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "A river cuts through rock, not because of its power, but because of its persistence.",
+    "author": "Jim Watkins"
+  },
+  {
+    "content": "It's not the years in your life that count. It's the life in your years.",
+    "author": "Abraham Lincoln"
+  },
+  {
+    "content": "Change your thoughts and you change your world.",
+    "author": "Norman Vincent Peale"
+  },
+  {
+    "content": "Either you run the day, or the day runs you.",
+    "author": "Jim Rohn"
+  },
+  {
+    "content": "Life shrinks or expands in proportion to one's courage.",
+    "author": "Anais Nin"
+  },
+  {
+    "content": "There is only one way to avoid criticism: do nothing, say nothing, and be nothing.",
+    "author": "Aristotle"
+  },
+  {
+    "content": "Do what you can, where you are, with what you've got.",
+    "author": "Teddy Roosevelt"
+  },
+  {
+    "content": "We must believe that we are gifted for something, and that this thing, at whatever cost, must be attained.",
+    "author": "Marie Curie"
+  },
+  {
+    "content": "Too many of us are not living our dreams because we are living our fears.",
+    "author": "Les Brown"
+  },
+  {
+    "content": "I didn't fail the test. I just found 100 ways to do it wrong.",
+    "author": "Benjamin Franklin"
+  },
+  {
+    "content": "It takes courage to grow up and become who you really are.",
+    "author": "E.E. Cummings"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "People rarely succeed unless they have fun in what they are doing.",
+    "author": "Dale Carnegie"
+  },
+  {
+    "content": "There is no royal road to anything. One thing at a time, all things in succession.",
+    "author": "Joshua Waitzkin"
+  },
+  {
+    "content": "Believe in yourself! Have faith in your abilities! Without a humble but reasonable confidence in your own powers you cannot be successful or happy.",
+    "author": "Norman Vincent Peale"
+  },
+  {
+    "content": "Things turn out best for the people who make the best of the way things turn out.",
+    "author": "John Wooden"
+  },
+  {
+    "content": "The number one reason people fail in life is because they listen to their friends, family, and neighbors.",
+    "author": "Napoleon Hill"
+  },
+  {
+    "content": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb"
+  },
+  {
+    "content": "An unexamined life is not worth living.",
+    "author": "Socrates"
+  },
+  {
+    "content": "Eighty percent of success is showing up.",
+    "author": "Woody Allen"
+  },
+  {
+    "content": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs"
+  },
+  {
+    "content": "Winning isn't everything, but wanting to win is.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "I am thankful for a problem I have because it means I am alive to solve it.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Falling down is not a failure. Failure comes when you stay where you've fallen.",
+    "author": "Socrates"
+  },
+  {
+    "content": "If you're offered a seat on a rocket ship, don't ask what seat! Just get on.",
+    "author": "Sheryl Sandberg"
+  },
+  {
+    "content": "I attribute my success to this: I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "content": "You may be disappointed if you fail, but you are doomed if you don't try.",
+    "author": "Beverly Sills"
+  },
+  {
+    "content": "Remember no one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "The mind is everything. What you think you become.",
+    "author": "Buddha"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "It is never too late to be what you might have been.",
+    "author": "George Eliot"
+  },
+  {
+    "content": "Life isn't about getting and having, it's about giving and being.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "content": "Two roads diverged in a wood, and I—I took the one less traveled by, And that has made all the difference.",
+    "author": "Robert Frost"
+  },
+  {
+    "content": "I attribute my success to this—I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "content": "I've missed more than 9000 shots in my career. I've lost almost 300 games. 26 times I've been trusted to take the game winning shot and missed. I've failed over and over and over again in my life. And that is why I succeed.",
+    "author": "Michael Jordan"
+  },
+  {
+    "content": "The most difficult thing is the decision to act, the rest is merely tenacity.",
+    "author": "Amelia Earhart"
+  },
+  {
+    "content": "Every strike brings me closer to the next home run.",
+    "author": "Babe Ruth"
+  },
+  {
+    "content": "Definiteness of purpose is the starting point of all achievement.",
+    "author": "W. Clement Stone"
+  },
+  {
+    "content": "We must balance conspicuous consumption with conscious capitalism.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "We become what we think about.",
+    "author": "Earl Nightingale"
+  },
+  {
+    "content": "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do, so throw off the bowlines, sail away from safe harbor, catch the trade winds in your sails.  Explore, Dream, Discover.",
+    "author": "Mark Twain"
+  },
+  {
+    "content": "Life is 10% what happens to me and 90% of how I react to it.",
+    "author": "Charles Swindoll"
+  },
+  {
+    "content": "The most common way people give up their power is by thinking they don't have any.",
+    "author": "Alice Walker"
+  },
+  {
+    "content": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb"
+  },
+  {
+    "content": "An unexamined life is not worth living.",
+    "author": "Socrates"
+  },
+  {
+    "content": "Eighty percent of success is showing up.",
+    "author": "Woody Allen"
+  },
+  {
+    "content": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs"
+  },
+  {
+    "content": "Winning isn't everything, but wanting to win is.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "I am thankful for a problem I have because it means I am alive to solve it.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Falling down is not a failure. Failure comes when you stay where you've fallen.",
+    "author": "Socrates"
+  },
+  {
+    "content": "If you're offered a seat on a rocket ship, don't ask what seat! Just get on.",
+    "author": "Sheryl Sandberg"
+  },
+  {
+    "content": "I attribute my success to this: I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "content": "You may be disappointed if you fail, but you are doomed if you don't try.",
+    "author": "Beverly Sills"
+  },
+  {
+    "content": "Remember no one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "The mind is everything. What you think you become.",
+    "author": "Buddha"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "It is never too late to be what you might have been.",
+    "author": "George Eliot"
+  },
+  {
+    "content": "Life isn't about getting and having, it's about giving and being.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "content": "Two roads diverged in a wood, and I—I took the one less traveled by, And that has made all the difference.",
+    "author": "Robert Frost"
+  },
+  {
+    "content": "I attribute my success to this—I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "content": "I've missed more than 9000 shots in my career. I've lost almost 300 games. 26 times I've been trusted to take the game winning shot and missed. I've failed over and over and over again in my life. And that is why I succeed.",
+    "author": "Michael Jordan"
+  },
+  {
+    "content": "The most difficult thing is the decision to act, the rest is merely tenacity.",
+    "author": "Amelia Earhart"
+  },
+  {
+    "content": "Every strike brings me closer to the next home run.",
+    "author": "Babe Ruth"
+  },
+  {
+    "content": "Definiteness of purpose is the starting point of all achievement.",
+    "author": "W. Clement Stone"
+  },
+  {
+    "content": "We must balance conspicuous consumption with conscious capitalism.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "We become what we think about.",
+    "author": "Earl Nightingale"
+  },
+  {
+    "content": "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do, so throw off the bowlines, sail away from safe harbor, catch the trade winds in your sails.  Explore, Dream, Discover.",
+    "author": "Mark Twain"
+  },
+  {
+    "content": "Life is 10% what happens to me and 90% of how I react to it.",
+    "author": "Charles Swindoll"
+  },
+  {
+    "content": "The most common way people give up their power is by thinking they don't have any.",
+    "author": "Alice Walker"
+  },
+  {
+    "content": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb"
+  },
+  {
+    "content": "An unexamined life is not worth living.",
+    "author": "Socrates"
+  },
+  {
+    "content": "Eighty percent of success is showing up.",
+    "author": "Woody Allen"
+  },
+  {
+    "content": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs"
+  },
+  {
+    "content": "Winning isn't everything, but wanting to win is.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "I am thankful for a problem I have because it means I am alive to solve it.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Falling down is not a failure. Failure comes when you stay where you've fallen.",
+    "author": "Socrates"
+  },
+  {
+    "content": "If you're offered a seat on a rocket ship, don't ask what seat! Just get on.",
+    "author": "Sheryl Sandberg"
+  },
+  {
+    "content": "I attribute my success to this: I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "content": "You may be disappointed if you fail, but you are doomed if you don't try.",
+    "author": "Beverly Sills"
+  },
+  {
+    "content": "Remember no one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "The mind is everything. What you think you become.",
+    "author": "Buddha"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "It is never too late to be what you might have been.",
+    "author": "George Eliot"
+  },
+  {
+    "content": "Life isn't about getting and having, it's about giving and being.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "content": "Two roads diverged in a wood, and I—I took the one less traveled by, And that has made all the difference.",
+    "author": "Robert Frost"
+  },
+  {
+    "content": "I attribute my success to this—I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "content": "I've missed more than 9000 shots in my career. I've lost almost 300 games. 26 times I've been trusted to take the game winning shot and missed. I've failed over and over and over again in my life. And that is why I succeed.",
+    "author": "Michael Jordan"
+  },
+  {
+    "content": "The most difficult thing is the decision to act, the rest is merely tenacity.",
+    "author": "Amelia Earhart"
+  },
+  {
+    "content": "Every strike brings me closer to the next home run.",
+    "author": "Babe Ruth"
+  },
+  {
+    "content": "Definiteness of purpose is the starting point of all achievement.",
+    "author": "W. Clement Stone"
+  },
+  {
+    "content": "We must balance conspicuous consumption with conscious capitalism.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "We become what we think about.",
+    "author": "Earl Nightingale"
+  },
+  {
+    "content": "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do, so throw off the bowlines, sail away from safe harbor, catch the trade winds in your sails.  Explore, Dream, Discover.",
+    "author": "Mark Twain"
+  },
+  {
+    "content": "Life is 10% what happens to me and 90% of how I react to it.",
+    "author": "Charles Swindoll"
+  },
+  {
+    "content": "The most common way people give up their power is by thinking they don't have any.",
+    "author": "Alice Walker"
+  },
+  {
+    "content": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb"
+  },
+  {
+    "content": "An unexamined life is not worth living.",
+    "author": "Socrates"
+  },
+  {
+    "content": "Eighty percent of success is showing up.",
+    "author": "Woody Allen"
+  },
+  {
+    "content": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs"
+  },
+  {
+    "content": "Winning isn't everything, but wanting to win is.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "I am thankful for a problem I have because it means I am alive to solve it.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Falling down is not a failure. Failure comes when you stay where you've fallen.",
+    "author": "Socrates"
+  },
+  {
+    "content": "If you're offered a seat on a rocket ship, don't ask what seat! Just get on.",
+    "author": "Sheryl Sandberg"
+  },
+  {
+    "content": "I attribute my success to this: I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "content": "You may be disappointed if you fail, but you are doomed if you don't try.",
+    "author": "Beverly Sills"
+  },
+  {
+    "content": "Remember no one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "The mind is everything. What you think you become.",
+    "author": "Buddha"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "It is never too late to be what you might have been.",
+    "author": "George Eliot"
+  },
+  {
+    "content": "Life isn't about getting and having, it's about giving and being.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "content": "Two roads diverged in a wood, and I—I took the one less traveled by, And that has made all the difference.",
+    "author": "Robert Frost"
+  },
+  {
+    "content": "I attribute my success to this—I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "content": "I've missed more than 9000 shots in my career. I've lost almost 300 games. 26 times I've been trusted to take the game winning shot and missed. I've failed over and over and over again in my life. And that is why I succeed.",
+    "author": "Michael Jordan"
+  },
+  {
+    "content": "The most difficult thing is the decision to act, the rest is merely tenacity.",
+    "author": "Amelia Earhart"
+  },
+  {
+    "content": "Every strike brings me closer to the next home run.",
+    "author": "Babe Ruth"
+  },
+  {
+    "content": "Definiteness of purpose is the starting point of all achievement.",
+    "author": "W. Clement Stone"
+  },
+  {
+    "content": "We must balance conspicuous consumption with conscious capitalism.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "We become what we think about.",
+    "author": "Earl Nightingale"
+  },
+  {
+    "content": "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do, so throw off the bowlines, sail away from safe harbor, catch the trade winds in your sails.  Explore, Dream, Discover.",
+    "author": "Mark Twain"
+  },
+  {
+    "content": "Life is 10% what happens to me and 90% of how I react to it.",
+    "author": "Charles Swindoll"
+  },
+  {
+    "content": "The most common way people give up their power is by thinking they don't have any.",
+    "author": "Alice Walker"
+  },
+  {
+    "content": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb"
+  },
+  {
+    "content": "An unexamined life is not worth living.",
+    "author": "Socrates"
+  },
+  {
+    "content": "Eighty percent of success is showing up.",
+    "author": "Woody Allen"
+  },
+  {
+    "content": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs"
+  },
+  {
+    "content": "Winning isn't everything, but wanting to win is.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "I am thankful for a problem I have because it means I am alive to solve it.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Falling down is not a failure. Failure comes when you stay where you've fallen.",
+    "author": "Socrates"
+  },
+  {
+    "content": "If you're offered a seat on a rocket ship, don't ask what seat! Just get on.",
+    "author": "Sheryl Sandberg"
+  },
+  {
+    "content": "I attribute my success to this: I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "content": "You may be disappointed if you fail, but you are doomed if you don't try.",
+    "author": "Beverly Sills"
+  },
+  {
+    "content": "Remember no one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "The mind is everything. What you think you become.",
+    "author": "Buddha"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "It is never too late to be what you might have been.",
+    "author": "George Eliot"
+  },
+  {
+    "content": "Life isn't about getting and having, it's about giving and being.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "content": "Two roads diverged in a wood, and I—I took the one less traveled by, And that has made all the difference.",
+    "author": "Robert Frost"
+  },
+  {
+    "content": "I attribute my success to this—I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "content": "I've missed more than 9000 shots in my career. I've lost almost 300 games. 26 times I've been trusted to take the game winning shot and missed. I've failed over and over and over again in my life. And that is why I succeed.",
+    "author": "Michael Jordan"
+  },
+  {
+    "content": "The most difficult thing is the decision to act, the rest is merely tenacity.",
+    "author": "Amelia Earhart"
+  },
+  {
+    "content": "Every strike brings me closer to the next home run.",
+    "author": "Babe Ruth"
+  },
+  {
+    "content": "Definiteness of purpose is the starting point of all achievement.",
+    "author": "W. Clement Stone"
+  },
+  {
+    "content": "We must balance conspicuous consumption with conscious capitalism.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "We become what we think about.",
+    "author": "Earl Nightingale"
+  },
+  {
+    "content": "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do, so throw off the bowlines, sail away from safe harbor, catch the trade winds in your sails.  Explore, Dream, Discover.",
+    "author": "Mark Twain"
+  },
+  {
+    "content": "Life is 10% what happens to me and 90% of how I react to it.",
+    "author": "Charles Swindoll"
+  },
+  {
+    "content": "The most common way people give up their power is by thinking they don't have any.",
+    "author": "Alice Walker"
+  },
+  {
+    "content": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb"
+  },
+  {
+    "content": "An unexamined life is not worth living.",
+    "author": "Socrates"
+  },
+  {
+    "content": "Eighty percent of success is showing up.",
+    "author": "Woody Allen"
+  },
+  {
+    "content": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs"
+  },
+  {
+    "content": "Winning isn't everything, but wanting to win is.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "I am thankful for a problem I have because it means I am alive to solve it.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Falling down is not a failure. Failure comes when you stay where you've fallen.",
+    "author": "Socrates"
+  },
+  {
+    "content": "If you're offered a seat on a rocket ship, don't ask what seat! Just get on.",
+    "author": "Sheryl Sandberg"
+  },
+  {
+    "content": "I attribute my success to this: I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "content": "You may be disappointed if you fail, but you are doomed if you don't try.",
+    "author": "Beverly Sills"
+  },
+  {
+    "content": "Remember no one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "The mind is everything. What you think you become.",
+    "author": "Buddha"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "It is never too late to be what you might have been.",
+    "author": "George Eliot"
+  },
+  {
+    "content": "Life isn't about getting and having, it's about giving and being.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "content": "Two roads diverged in a wood, and I—I took the one less traveled by, And that has made all the difference.",
+    "author": "Robert Frost"
+  },
+  {
+    "content": "I attribute my success to this—I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "content": "I've missed more than 9000 shots in my career. I've lost almost 300 games. 26 times I've been trusted to take the game winning shot and missed. I've failed over and over and over again in my life. And that is why I succeed.",
+    "author": "Michael Jordan"
+  },
+  {
+    "content": "The most difficult thing is the decision to act, the rest is merely tenacity.",
+    "author": "Amelia Earhart"
+  },
+  {
+    "content": "Every strike brings me closer to the next home run.",
+    "author": "Babe Ruth"
+  },
+  {
+    "content": "Definiteness of purpose is the starting point of all achievement.",
+    "author": "W. Clement Stone"
+  },
+  {
+    "content": "We must balance conspicuous consumption with conscious capitalism.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "We become what we think about.",
+    "author": "Earl Nightingale"
+  },
+  {
+    "content": "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do, so throw off the bowlines, sail away from safe harbor, catch the trade winds in your sails.  Explore, Dream, Discover.",
+    "author": "Mark Twain"
+  },
+  {
+    "content": "Life is 10% what happens to me and 90% of how I react to it.",
+    "author": "Charles Swindoll"
+  },
+  {
+    "content": "The most common way people give up their power is by thinking they don't have any.",
+    "author": "Alice Walker"
+  },
+  {
+    "content": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb"
+  },
+  {
+    "content": "An unexamined life is not worth living.",
+    "author": "Socrates"
+  },
+  {
+    "content": "Eighty percent of success is showing up.",
+    "author": "Woody Allen"
+  },
+  {
+    "content": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs"
+  },
+  {
+    "content": "Winning isn't everything, but wanting to win is.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "I am thankful for a problem I have because it means I am alive to solve it.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Falling down is not a failure. Failure comes when you stay where you've fallen.",
+    "author": "Socrates"
+  },
+  {
+    "content": "If you're offered a seat on a rocket ship, don't ask what seat! Just get on.",
+    "author": "Sheryl Sandberg"
+  },
+  {
+    "content": "I attribute my success to this: I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "content": "You may be disappointed if you fail, but you are doomed if you don't try.",
+    "author": "Beverly Sills"
+  },
+  {
+    "content": "Remember no one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "The mind is everything. What you think you become.",
+    "author": "Buddha"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "It is never too late to be what you might have been.",
+    "author": "George Eliot"
+  },
+  {
+    "content": "Life isn't about getting and having, it's about giving and being.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "content": "Two roads diverged in a wood, and I—I took the one less traveled by, And that has made all the difference.",
+    "author": "Robert Frost"
+  },
+  {
+    "content": "I attribute my success to this—I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "content": "I've missed more than 9000 shots in my career. I've lost almost 300 games. 26 times I've been trusted to take the game winning shot and missed. I've failed over and over and over again in my life. And that is why I succeed.",
+    "author": "Michael Jordan"
+  },
+  {
+    "content": "The most difficult thing is the decision to act, the rest is merely tenacity.",
+    "author": "Amelia Earhart"
+  },
+  {
+    "content": "Every strike brings me closer to the next home run.",
+    "author": "Babe Ruth"
+  },
+  {
+    "content": "Definiteness of purpose is the starting point of all achievement.",
+    "author": "W. Clement Stone"
+  },
+  {
+    "content": "We must balance conspicuous consumption with conscious capitalism.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "We become what we think about.",
+    "author": "Earl Nightingale"
+  },
+  {
+    "content": "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do, so throw off the bowlines, sail away from safe harbor, catch the trade winds in your sails.  Explore, Dream, Discover.",
+    "author": "Mark Twain"
+  },
+  {
+    "content": "Life is 10% what happens to me and 90% of how I react to it.",
+    "author": "Charles Swindoll"
+  },
+  {
+    "content": "The most common way people give up their power is by thinking they don't have any.",
+    "author": "Alice Walker"
+  },
+  {
+    "content": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb"
+  },
+  {
+    "content": "An unexamined life is not worth living.",
+    "author": "Socrates"
+  },
+  {
+    "content": "Eighty percent of success is showing up.",
+    "author": "Woody Allen"
+  },
+  {
+    "content": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs"
+  },
+  {
+    "content": "Winning isn't everything, but wanting to win is.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "I am thankful for a problem I have because it means I am alive to solve it.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Falling down is not a failure. Failure comes when you stay where you've fallen.",
+    "author": "Socrates"
+  },
+  {
+    "content": "If you're offered a seat on a rocket ship, don't ask what seat! Just get on.",
+    "author": "Sheryl Sandberg"
+  },
+  {
+    "content": "I attribute my success to this: I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "content": "You may be disappointed if you fail, but you are doomed if you don't try.",
+    "author": "Beverly Sills"
+  },
+  {
+    "content": "Remember no one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "The mind is everything. What you think you become.",
+    "author": "Buddha"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "It is never too late to be what you might have been.",
+    "author": "George Eliot"
+  },
+  {
+    "content": "Life isn't about getting and having, it's about giving and being.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "content": "Two roads diverged in a wood, and I—I took the one less traveled by, And that has made all the difference.",
+    "author": "Robert Frost"
+  },
+  {
+    "content": "I attribute my success to this—I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "content": "I've missed more than 9000 shots in my career. I've lost almost 300 games. 26 times I've been trusted to take the game winning shot and missed. I've failed over and over and over again in my life. And that is why I succeed.",
+    "author": "Michael Jordan"
+  },
+  {
+    "content": "The most difficult thing is the decision to act, the rest is merely tenacity.",
+    "author": "Amelia Earhart"
+  },
+  {
+    "content": "Every strike brings me closer to the next home run.",
+    "author": "Babe Ruth"
+  },
+  {
+    "content": "Definiteness of purpose is the starting point of all achievement.",
+    "author": "W. Clement Stone"
+  },
+  {
+    "content": "We must balance conspicuous consumption with conscious capitalism.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "We become what we think about.",
+    "author": "Earl Nightingale"
+  },
+  {
+    "content": "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do, so throw off the bowlines, sail away from safe harbor, catch the trade winds in your sails.  Explore, Dream, Discover.",
+    "author": "Mark Twain"
+  },
+  {
+    "content": "Life is 10% what happens to me and 90% of how I react to it.",
+    "author": "Charles Swindoll"
+  },
+  {
+    "content": "The most common way people give up their power is by thinking they don't have any.",
+    "author": "Alice Walker"
+  },
+  {
+    "content": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb"
+  },
+  {
+    "content": "An unexamined life is not worth living.",
+    "author": "Socrates"
+  },
+  {
+    "content": "Eighty percent of success is showing up.",
+    "author": "Woody Allen"
+  },
+  {
+    "content": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs"
+  },
+  {
+    "content": "Winning isn't everything, but wanting to win is.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "I am thankful for a problem I have because it means I am alive to solve it.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Falling down is not a failure. Failure comes when you stay where you've fallen.",
+    "author": "Socrates"
+  },
+  {
+    "content": "If you're offered a seat on a rocket ship, don't ask what seat! Just get on.",
+    "author": "Sheryl Sandberg"
+  },
+  {
+    "content": "I attribute my success to this: I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "content": "You may be disappointed if you fail, but you are doomed if you don't try.",
+    "author": "Beverly Sills"
+  },
+  {
+    "content": "Remember no one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "The mind is everything. What you think you become.",
+    "author": "Buddha"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "It is never too late to be what you might have been.",
+    "author": "George Eliot"
+  },
+  {
+    "content": "Life isn't about getting and having, it's about giving and being.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "content": "Two roads diverged in a wood, and I—I took the one less traveled by, And that has made all the difference.",
+    "author": "Robert Frost"
+  },
+  {
+    "content": "I attribute my success to this—I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "content": "I've missed more than 9000 shots in my career. I've lost almost 300 games. 26 times I've been trusted to take the game winning shot and missed. I've failed over and over and over again in my life. And that is why I succeed.",
+    "author": "Michael Jordan"
+  },
+  {
+    "content": "The most difficult thing is the decision to act, the rest is merely tenacity.",
+    "author": "Amelia Earhart"
+  },
+  {
+    "content": "Every strike brings me closer to the next home run.",
+    "author": "Babe Ruth"
+  },
+  {
+    "content": "Definiteness of purpose is the starting point of all achievement.",
+    "author": "W. Clement Stone"
+  },
+  {
+    "content": "We must balance conspicuous consumption with conscious capitalism.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "We become what we think about.",
+    "author": "Earl Nightingale"
+  },
+  {
+    "content": "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do, so throw off the bowlines, sail away from safe harbor, catch the trade winds in your sails.  Explore, Dream, Discover.",
+    "author": "Mark Twain"
+  },
+  {
+    "content": "Life is 10% what happens to me and 90% of how I react to it.",
+    "author": "Charles Swindoll"
+  },
+  {
+    "content": "The most common way people give up their power is by thinking they don't have any.",
+    "author": "Alice Walker"
+  },
+  {
+    "content": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb"
+  },
+  {
+    "content": "An unexamined life is not worth living.",
+    "author": "Socrates"
+  },
+  {
+    "content": "Eighty percent of success is showing up.",
+    "author": "Woody Allen"
+  },
+  {
+    "content": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs"
+  },
+  {
+    "content": "Winning isn't everything, but wanting to win is.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "I am thankful for a problem I have because it means I am alive to solve it.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Falling down is not a failure. Failure comes when you stay where you've fallen.",
+    "author": "Socrates"
+  },
+  {
+    "content": "If you're offered a seat on a rocket ship, don't ask what seat! Just get on.",
+    "author": "Sheryl Sandberg"
+  },
+  {
+    "content": "I attribute my success to this: I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "content": "You may be disappointed if you fail, but you are doomed if you don't try.",
+    "author": "Beverly Sills"
+  },
+  {
+    "content": "Remember no one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "The mind is everything. What you think you become.",
+    "author": "Buddha"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "It is never too late to be what you might have been.",
+    "author": "George Eliot"
+  },
+  {
+    "content": "Life isn't about getting and having, it's about giving and being.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein"
+  },
+  {
+    "content": "Two roads diverged in a wood, and I—I took the one less traveled by, And that has made all the difference.",
+    "author": "Robert Frost"
+  },
+  {
+    "content": "I attribute my success to this—I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "content": "I've missed more than 9000 shots in my career. I've lost almost 300 games. 26 times I've been trusted to take the game winning shot and missed. I've failed over and over and over again in my life. And that is why I succeed.",
+    "author": "Michael Jordan"
+  },
+  {
+    "content": "The most difficult thing is the decision to act, the rest is merely tenacity.",
+    "author": "Amelia Earhart"
+  },
+  {
+    "content": "Every strike brings me closer to the next home run.",
+    "author": "Babe Ruth"
+  },
+  {
+    "content": "Definiteness of purpose is the starting point of all achievement.",
+    "author": "W. Clement Stone"
+  },
+  {
+    "content": "We must balance conspicuous consumption with conscious capitalism.",
+    "author": "Kevin Kruse"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "We become what we think about.",
+    "author": "Earl Nightingale"
+  },
+  {
+    "content": "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do, so throw off the bowlines, sail away from safe harbor, catch the trade winds in your sails.  Explore, Dream, Discover.",
+    "author": "Mark Twain"
+  },
+  {
+    "content": "Life is 10% what happens to me and 90% of how I react to it.",
+    "author": "Charles Swindoll"
+  },
+  {
+    "content": "The most common way people give up their power is by thinking they don't have any.",
+    "author": "Alice Walker"
+  },
+  {
+    "content": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb"
+  },
+  {
+    "content": "An unexamined life is not worth living.",
+    "author": "Socrates"
+  },
+  {
+    "content": "Eighty percent of success is showing up.",
+    "author": "Woody Allen"
+  },
+  {
+    "content": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs"
+  },
+  {
+    "content": "Winning isn't everything, but wanting to win is.",
+    "author": "Vince Lombardi"
+  },
+  {
+    "content": "I am thankful for a problem I have because it means I am alive to solve it.",
+    "author": "Unknown"
+  },
+  {
+    "content": "Falling down is not a failure. Failure comes when you stay where you've fallen.",
+    "author": "Socrates"
+  },
+  {
+    "content": "If you're offered a seat on a rocket ship, don't ask what seat! Just get on.",
+    "author": "Sheryl Sandberg"
+  },
+  {
+    "content": "I attribute my success to this: I never gave or took any excuse.",
+    "author": "Florence Nightingale"
+  },
+  {
+    "content": "If you look at what you have in life, you'll always have more.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "content": "You may be disappointed if you fail, but you are doomed if you don't try.",
+    "author": "Beverly Sills"
+  },
+  {
+    "content": "Remember no one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "content": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon"
+  },
+  {
+    "content": "The mind is everything. What you think you become.",
+    "author": "Buddha"
+  },
+  {
+    "content": "The best revenge is massive success.",
+    "author": "Frank Sinatra"
+  },
+  {
+    "content": "It is never too late to be what you might have been.",
+    "author": "George Eliot"
+  }
+]
