@@ -5,6 +5,6 @@ import App from '../App'
 describe('Zen Quotes App', () => {
   it('renders the initial loading state', () => {
     render(<App />)
-    expect(screen.getByText(/Finding Zen.../i)).toBeInTheDocument()
+    expect(screen.getByText(/Finding Wisdom.../i)).toBeInTheDocument()
   })
 })
